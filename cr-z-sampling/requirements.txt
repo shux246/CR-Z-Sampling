@@ -1,0 +1,25 @@
+# Core diffusion & transformer stack (install PyTorch + torchvision matching your CUDA version first)
+setuptools<81
+wheel
+diffusers>=0.30.0
+transformers>=4.44.0,<5.0.0
+accelerate>=0.30.0
+safetensors
+huggingface_hub
+datasets>=3.0.0,<4.0.0
+open_clip_torch
+timm
+einops
+pillow
+numpy<2.0.0
+scipy
+matplotlib
+seaborn
+tqdm
+pyyaml
+pytest
+
+# Optional / Evaluation & Reward Models (see README for --no-build-isolation notes on setuptools):
+# image-reward==1.5
+# fairscale
+# openai-clip
